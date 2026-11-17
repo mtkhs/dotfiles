@@ -88,3 +88,8 @@ function prompt {
 	}
 	"PS $($executionContext.SessionState.Path.CurrentLocation)$('>' * ($nestedPromptLevel + 1)) "
 }
+
+# mise: プロジェクトの .mise.toml に書かれたバージョンのツールを PATH に載せる
+if (Get-Command mise -ErrorAction SilentlyContinue) {
+	mise activate pwsh | Out-String | Invoke-Expression
+}

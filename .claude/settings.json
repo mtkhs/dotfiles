@@ -7,22 +7,7 @@
   },
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true,
-    "ponytail@ponytail": true,
-    "superpowers@superpowers-marketplace": true
-  },
-  "extraKnownMarketplaces": {
-    "ponytail": {
-      "source": {
-        "repo": "DietrichGebert/ponytail",
-        "source": "github"
-      }
-    },
-    "superpowers-marketplace": {
-      "source": {
-        "repo": "obra/superpowers-marketplace",
-        "source": "github"
-      }
-    }
+    "superpowers@claude-plugins-official": true
   },
   "hooks": {
     "UserPromptSubmit": [
@@ -40,8 +25,8 @@
   "permissions": {
     "allow": [
       "List(*)",
-      "Read(*)",
-      "Write(*)",
+      "Read",
+      "Write",
       "Fetch(https://*)",
       "WebFetch(domain:*)",
       "WebSearch",
@@ -125,6 +110,7 @@
   "skipDangerousModePermissionPrompt": true,
   "statusLine": {
     "command": "npx him0/claude-code-statusline",
+    "refreshInterval": 60,
     "type": "command"
   },
   "viewMode": "focus"

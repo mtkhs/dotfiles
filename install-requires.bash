@@ -56,9 +56,4 @@ claude mcp add playwright -s user -- npx -y @playwright/mcp@latest
 
 # plugins
 claude plugin install frontend-design@claude-plugins-official
-
-claude plugin marketplace add DietrichGebert/ponytail
-claude plugin install ponytail@ponytail
-
-claude plugin marketplace add obra/superpowers-marketplace
-claude plugin install superpowers@superpowers-marketplace
+claude plugin install superpowers@claude-plugins-official

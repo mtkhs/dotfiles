@@ -6,7 +6,7 @@ Write-Host "Install dependencies"
 # winget packages
 # --------------------------------------------------
 # PowerShell profile: eza / bat / ripgrep / delta / fzf / less / nvim
-# configs: wezterm (windows/.config/wezterm), git (.gitconfig), nvim (.config/nvim)
+# configs: wezterm (windows/.config/wezterm), git (.gitconfig), nvim (.config/nvim), psmux (windows/.psmux.conf)
 $packages = @(
     "Microsoft.PowerShell"
     "wez.wezterm.nightly"
@@ -23,6 +23,8 @@ $packages = @(
     "junegunn.fzf"
     "Neovim.Neovim"
     "OpenJS.NodeJS.LTS"
+    "jdx.mise"
+    "marlocarlo.psmux"
 )
 
 foreach ($id in $packages) {
@@ -44,9 +46,4 @@ claude mcp add playwright -s user -- npx -y '@playwright/mcp@latest'
 
 # plugins
 claude plugin install frontend-design@claude-plugins-official
-
-claude plugin marketplace add DietrichGebert/ponytail
-claude plugin install ponytail@ponytail
-
-claude plugin marketplace add obra/superpowers-marketplace
-claude plugin install superpowers@superpowers-marketplace
+claude plugin install superpowers@claude-plugins-official
