@@ -40,7 +40,8 @@ irm https://claude.ai/install.ps1 | iex
 npm install -g agent-browser
 
 # MCP servers
-claude mcp add serena -s user -- uvx --from git+https://github.com/oraios/serena serena start-mcp-server --context claude-code --enable-web-dashboard false
+uv tool install git+https://github.com/oraios/serena
+claude mcp add serena -s user -- serena start-mcp-server --context claude-code --enable-web-dashboard false
 claude mcp add context7 -s user -- npx -y '@upstash/context7-mcp@latest'
 claude mcp add playwright -s user -- npx -y '@playwright/mcp@latest'
 
