@@ -39,7 +39,7 @@ $ErrorActionPreference = "Stop"
 # Where in the live config to look. Tracked files found here are synced;
 # untracked ones are reported. Everything outside (cache/, projects/,
 # history.jsonl, plugins/, sessions/, ...) is never examined.
-$ScanDirs  = @("agents", "commands", "languages", "rules", "skills")
+$ScanDirs  = @("agents", "commands", "rules", "skills")
 $ScanFiles = @("CLAUDE.md", "settings.json")
 
 # Machine-specific keys. Claude Code reads these only from ~/.claude/settings.json

@@ -78,7 +78,7 @@ done
 # Where in the live config to look. Tracked files found here are synced;
 # untracked ones are reported. Everything outside (cache/, projects/,
 # history.jsonl, plugins/, sessions/, ...) is never examined.
-SCAN_DIRS=(agents commands languages rules skills)
+SCAN_DIRS=(agents commands rules skills)
 SCAN_FILES=(CLAUDE.md settings.json)
 
 # Machine-specific keys. Claude Code reads these only from ~/.claude/settings.json
