@@ -17,7 +17,24 @@
       }
     }
   },
+  "env": {
+    "MISE_AUTO_INSTALL": "false",
+    "MISE_EXEC_AUTO_INSTALL": "false",
+    "MISE_NOT_FOUND_AUTO_INSTALL": "false"
+  },
   "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Monitor|mcp__.*",
+        "hooks": [
+          {
+            "command": "G=\"$HOME/workspace/secretary/bin/guard.sh\"; [ ! -f \"$G\" ] || bash \"$G\" --without-git-push || exit 2",
+            "shell": "bash",
+            "type": "command"
+          }
+        ]
+      }
+    ],
     "UserPromptSubmit": [
       {
         "hooks": [
