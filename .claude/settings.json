@@ -28,7 +28,7 @@
         "matcher": "Bash|PowerShell|Monitor|mcp__.*",
         "hooks": [
           {
-            "command": "G=\"$HOME/workspace/secretary/bin/guard.sh\"; [ ! -f \"$G\" ] || bash \"$G\" --without-git-push || exit 2",
+            "command": "G=\"$HOME/.claude/hooks/local/guard.sh\"; [ ! -f \"$G\" ] || bash \"$G\" || exit 2",
             "shell": "bash",
             "type": "command"
           }
