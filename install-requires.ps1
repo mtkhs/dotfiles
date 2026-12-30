@@ -36,7 +36,7 @@ foreach ($id in $packages) {
 # --------------------------------------------------
 irm https://claude.ai/install.ps1 | iex
 
-# required CLIs (~/.claude/CLAUDE.md)
+# required CLIs (~/.claude/AGENTS.md)
 npm install -g agent-browser
 
 # MCP servers

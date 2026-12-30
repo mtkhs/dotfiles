@@ -40,7 +40,7 @@ $ErrorActionPreference = "Stop"
 # untracked ones are reported. Everything outside (cache/, projects/,
 # history.jsonl, plugins/, sessions/, ...) is never examined.
 $ScanDirs  = @("agents", "commands", "rules", "skills")
-$ScanFiles = @("CLAUDE.md", "settings.json")
+$ScanFiles = @("README.md", "CLAUDE.md", "USER.md", "SOUL.md", "AGENTS.md", "settings.json")
 
 # Machine-specific keys. Claude Code reads these only from ~/.claude/settings.json
 # (settings.local.json is ignored for them), so they cannot be separated by file.

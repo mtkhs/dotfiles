@@ -46,7 +46,7 @@ esac
 # --------------------------------------------------
 curl -fsSL https://claude.ai/install.sh | bash
 
-# required CLIs (~/.claude/CLAUDE.md)
+# required CLIs (~/.claude/AGENTS.md)
 npm install -g agent-browser
 
 # MCP servers
