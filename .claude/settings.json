@@ -23,6 +23,18 @@
     "MISE_NOT_FOUND_AUTO_INSTALL": "false"
   },
   "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "command": "bash \"$HOME/.claude/hooks/refuse-instead-of-asking.sh\"",
+            "shell": "bash",
+            "type": "command"
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
       {
         "matcher": "Bash|PowerShell|Monitor|mcp__.*",
