@@ -45,4 +45,3 @@ claude mcp add playwright -s user -- npx -y '@playwright/mcp@latest'
 
 # plugins
 claude plugin install frontend-design@claude-plugins-official
-claude plugin install superpowers@claude-plugins-official

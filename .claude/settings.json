@@ -7,7 +7,7 @@
   },
   "enabledPlugins": {
     "imozuru@imozuru": true,
-    "superpowers@claude-plugins-official": true
+    "superpowers@claude-plugins-official": false
   },
   "extraKnownMarketplaces": {
     "imozuru": {
