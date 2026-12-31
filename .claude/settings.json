@@ -35,12 +35,58 @@
         ]
       }
     ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "command": "F=\"$HOME/.claude/hooks/local/check-commit.sh\"; [ ! -f \"$F\" ] || bash \"$F\"",
+            "shell": "bash",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "command": "F=\"$HOME/.claude/hooks/local/check-commit.sh\"; [ ! -f \"$F\" ] || bash \"$F\"",
+            "shell": "bash",
+            "type": "command"
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "command": "F=\"$HOME/.claude/hooks/local/protect-data.sh\"; [ ! -f \"$F\" ] || bash \"$F\"",
+            "shell": "bash",
+            "type": "command"
+          }
+        ]
+      },
       {
         "matcher": "Bash|PowerShell|Monitor|mcp__.*",
         "hooks": [
           {
             "command": "G=\"$HOME/.claude/hooks/local/guard.sh\"; [ ! -f \"$G\" ] || bash \"$G\" || exit 2",
+            "shell": "bash",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "command": "F=\"$HOME/.claude/hooks/local/remind-feedback-review.sh\"; [ ! -f \"$F\" ] || bash \"$F\"",
             "shell": "bash",
             "type": "command"
           }
