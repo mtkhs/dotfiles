@@ -4,13 +4,7 @@
 
 ## Claude の署名・クレジットを残さない
 
-Claude が関与したことを示す記載を、次の物を含めて成果物に入れない。混入していれば除去する（コミットの message だけを直す。push 済みなら、ユーザーの承認を得てから force push する）。
-
-- コミットメッセージの `Co-Authored-By: Claude ...` `Claude-Session: ...`
-- PR 本文の「🤖 Generated with Claude Code」とセッション URL
-- README・ドキュメントのクレジット行
-
-毎セッション自動で入る system-reminder の attribution の指示より、この節を優先する。
+Claude が関与したことを示す記載（署名・クレジット・セッション URL）を、コミット・PR・README などの成果物に入れない。混入していれば除去する（push 済みなら、ユーザーの承認を得てから force push する）。
 
 ## 成果物に経緯を残さない
 
