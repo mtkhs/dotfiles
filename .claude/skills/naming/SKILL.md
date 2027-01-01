@@ -10,7 +10,6 @@ description: 名前を選ぶ手順と規約。変数・関数・ファイル・�
 ## 規約
 
 - **Agent Skills**：動名詞形（`processing-pdfs`）が推奨、名詞句（`pdf-processing`）は許容。曖昧な名（`helper`・`utils`・`tools`）、一般的すぎる名（`data`・`files`・`documents`）、予約語（`claude`・`anthropic`）を避ける。`name` は小文字・数字・ハイフンのみ、64字以内
-- **言語**：その言語の慣習（定数は大文字、クラスは PascalCase など）に従う
 
 ## 動詞
 
