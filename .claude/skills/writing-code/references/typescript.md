@@ -1,8 +1,3 @@
----
-paths:
-  - "**/*.{ts,tsx,mts,cts}"
----
-
 # TypeScript ルール
 
 - `any` 型を使わない。外から届く値は `unknown` で受け、型を確かめてから使う

@@ -1,8 +1,3 @@
----
-paths:
-  - "**/*.py"
----
-
 # Python ルール
 
 - Linter/Formatter は ruff

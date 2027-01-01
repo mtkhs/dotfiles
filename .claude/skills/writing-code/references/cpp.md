@@ -1,9 +1,3 @@
----
-paths:
-  - "**/*.{c,cc,cpp,cxx,h,hpp}"
-  - "**/CMakeLists.txt"
----
-
 # C++ ルール
 
 - 64bit ターゲット。Windows は Visual Studio 2022、Linux は GCC か Clang

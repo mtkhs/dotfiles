@@ -5,7 +5,7 @@ description: 名前を選ぶ手順と規約。変数・関数・ファイル・�
 
 # 命名を考える
 
-原則（正確性・識別性・平易さ・一貫性）は `~/.claude/rules/naming.md`。コードの中の名前は、`~/.claude/rules/code-naming.md` も開いて読む。
+原則（正確性・識別性・平易さ・一貫性）は `~/.claude/rules/naming.md`。コードの中の名前の決まりは `writing-code`。
 
 ## 規約
 
