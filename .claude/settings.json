@@ -3,7 +3,8 @@
   "agentPushNotifEnabled": true,
   "attribution": {
     "commit": "",
-    "pr": ""
+    "pr": "",
+    "sessionUrl": false
   },
   "enabledPlugins": {
     "imozuru@imozuru": true,
