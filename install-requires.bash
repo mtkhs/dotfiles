@@ -51,7 +51,7 @@ npm install -g agent-browser
 
 # MCP servers
 claude mcp add context7 -s user -- npx -y @upstash/context7-mcp@latest
-claude mcp add playwright -s user -- npx -y @playwright/mcp@latest
+claude mcp add playwright -s user -- npx -y @playwright/mcp@latest --idle-timeout 3600000
 
 # plugins
 claude plugin install frontend-design@claude-plugins-official
